@@ -32,8 +32,16 @@ dependencies: [
 
 | Product | What it includes |
 |---|---|
-| `WortiseSDK` | The SDK plus the Google Mobile Ads mediation adapters Wortise uses (BidMachine, DT Exchange, InMobi, Liftoff Monetize, Meta, Pangle, Unity Ads). Recommended. |
-| `WortiseSDKCore` | The SDK only. Add Google's per-network adapter packages yourself if you want a subset. |
+| `WortiseSDK` | `WortiseCore` plus the Google Mobile Ads mediation adapters Wortise uses (BidMachine, DT Exchange, InMobi, Liftoff Monetize, Meta, Pangle, Unity Ads). This is the default product, recommended for most apps. |
+| `WortiseCore` | The SDK and Google Mobile Ads, without mediation adapters. Add Google's per-network adapter packages yourself if you want a subset. |
+
+Add only one of them to your app target. The module is the same with both products:
+
+```swift
+import WortiseSDK
+```
+
+`WortiseCore` replaces the `WortiseSDKCore` product of earlier versions.
 
 ## Documentation
 
