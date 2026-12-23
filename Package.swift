@@ -31,9 +31,9 @@
 
 import PackageDescription
 
-private let version              = "1.9.0-beta.1"
+private let version              = "1.9.0-beta.2"
 private let binaryTargetUrl      = "https://cdn.resources.wortise.com/sdk/ios/wortise-ios-sdk-spm-\(version).zip"
-private let binaryTargetChecksum = "a158295f4ceb87157bb5984b3efa6d6def1a4aa5145b2e509857008122856678"
+private let binaryTargetChecksum = "9f0b2f8426612e1dee2d7a770a9f0a2487820cf546583f7c8544fb4a3b58d414"
 
 let package = Package(
     name: "WortiseSDK",
